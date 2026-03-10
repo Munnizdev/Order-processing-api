@@ -53,11 +53,11 @@ npm install
 ```
 
 3. Configure seu arquivo .env:
-
+```bash
 MONGO_URI=<SUA_URI_DO_MONGODB>
 JWT_SECRET=<SEU_SEGREDO_JWT>
 PORT=3000
-
+```
 4. Inicie o servidor:
 
 ```bash
