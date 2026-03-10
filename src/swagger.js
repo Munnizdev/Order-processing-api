@@ -54,7 +54,7 @@ const swaggerDocument = {
         responses: { 200: { description: "Lista de pedidos" } }
       }
     }
-    // Você pode adicionar os outros endpoints (GET/PUT/DELETE) da mesma forma
+  
   },
   components: {
     securitySchemes: {
